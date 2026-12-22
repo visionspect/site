@@ -4,7 +4,9 @@
 [build]
   publish = "."
   # Skip a production deploy (and its credits) when only docs or repo files changed.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)README.md' ':(exclude)CLAUDE.md' ':(exclude).github/'"
+  # Compares with the previous commit on main, not $CACHED_COMMIT_REF: after a PR preview or a
+  # missing cache that can equal the merge itself, and Netlify cancels a real deploy.
+  ignore = "test \"$CONTEXT\" = production && git diff --quiet $COMMIT_REF^ $COMMIT_REF -- . ':(exclude)README.md' ':(exclude)CLAUDE.md' ':(exclude).github/'"
 
 [[headers]]
   for = "/*"
