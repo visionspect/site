@@ -7,7 +7,7 @@ Marketing site for VisionSpect Solutions. Static HTML/CSS/JS, deployed by Netlif
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | The landing page: hero with the inspection animation, services, vendor-neutral, process, about, contact form |
+| `index.html` | The landing page: hero with the inspection animation, health check, independence, process, about, contact form |
 | `privacy.html` | Privacy page (form + analytics) |
 | `thanks.html` | Shown after the contact form is sent (noindex) |
 | `404.html` | Page-not-found, used automatically by Netlify |

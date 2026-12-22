@@ -20,8 +20,12 @@ on every merge to `main`.
   anywhere on the site.
   Exception: `/lab/` holds unlisted R&D pages behind an access code (currently the SCDOT
   camera-health pilot). Never link to `/lab/` from public pages, the sitemap or robots.txt.
-- Positioning: vendor-neutral. "We pick the system that fits your part, not the one we're
-  paid to sell." Vendor neutral, no hardware sales. Based in Greenville, SC; serves SC manufacturers.
+- Positioning (Dec 2026): independent health checks on vision systems plants already run.
+  "Your cameras watch the line. We watch your cameras." We don't sell cameras and we don't bid
+  the repairs on systems we check. Based in Greenville, SC; serves SC manufacturers.
+- New systems come by referral only: one line in the footer, never a service on the page.
+- Never call a system "certified", "compliant" or "performing correctly", and never say a standard
+  requires a health check. The report says what the camera caught and missed; it supports an audit.
 - We integrate and configure systems; we don't make cameras. Say "integrate" or
   "configure", never "build" a system.
 - Fonts: Montserrat for headings, Lato for body. Self-hosted in `assets/fonts/`. Do not
@@ -37,10 +41,14 @@ on every merge to `main`.
   pure black (#000) so the lens's black disc blends in.
 - Don't name past employers. Say "automotive manufacturing".
 - Write "SCMEP" with no space.
-- Service names are proper names in Title Case: Vision System Health Check, New Inspection,
-  Support & Tuning.
-- Credentials that may be shown: SCMEP third-party provider, SourceSC approved supplier,
-  work aligned to ISO 9001 and IATF 16949. Don't add certifications, client names, logos
+- The service name is a proper name in Title Case: Vision System Health Check ("Health Check" on
+  buttons). In running text, "a health check" is fine.
+- Prices on the site: $5,500 health check, $950 records review, $1,500 added system. Change them
+  everywhere at once.
+- Founding rate: $3,900 for the first three health check clients. The "spots remaining" count in
+  `index.html` must always be true: lower it as each one books, and delete the block at zero.
+- Credentials that may be shown: SCMEP third-party provider, SourceSC approved supplier.
+  Don't claim alignment to a standard; findings are mapped to the client's standard. Don't add certifications, client names, logos
   or numbers that Nick hasn't confirmed.
 
 ## Copy
