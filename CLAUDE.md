@@ -42,11 +42,12 @@ on every merge to `main`.
 - Don't name past employers. Say "automotive manufacturing".
 - Write "SCMEP" with no space.
 - The service name is a proper name in Title Case: Vision System Health Check ("Health Check" on
-  buttons). In running text, "a health check" is fine.
+  buttons). Capitalize "Health Check" everywhere on the site, running text included.
 - Prices on the site: $5,500 health check, $950 records review, $1,500 added system. Change them
   everywhere at once.
-- Founding rate: $3,900 for the first three health check clients. The "spots remaining" count in
-  `index.html` must always be true: lower it as each one books, and delete the block at zero.
+- Founding rate: $3,900 for the first three Health Check clients of 2027. The "spots remaining" count in
+  `index.html` must always be true: lower it as each one books. At zero, delete the block and
+  show $5,500 alone, without the strikethrough or the $3,900 beside it.
 - Credentials that may be shown: SCMEP third-party provider, SourceSC approved supplier.
   Don't claim alignment to a standard; findings are mapped to the client's standard. Don't add certifications, client names, logos
   or numbers that Nick hasn't confirmed.
