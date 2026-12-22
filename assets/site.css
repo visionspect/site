@@ -208,6 +208,9 @@ p { margin: 0 0 1em; }
 .price strong { display: block; font-family: var(--font-head); font-size: 2.5rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; color: var(--ink); }
 .founding { margin: 0 0 24px; padding: 14px 18px; background: var(--green-tint); border: 1.5px solid var(--green); border-radius: var(--radius); }
 .founding strong { display: block; font-family: var(--font-head); font-size: 1.15rem; }
+.price s { color: #7C8990; font-weight: 700; text-decoration-color: var(--ink); text-decoration-thickness: 4px; margin-right: 10px; }
+.price-now { color: var(--green-ink); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .check h3 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); }
 .hook { font-style: italic; color: var(--green-ink); margin: 8px 0 14px; font-size: 1.05rem; }
 .check-main p:not(.hook, .check-out) { color: var(--steel); }
